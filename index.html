@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>Los 3 Amigos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" data-page="inicio" aria-label="Los 3 Amigos - início">
+      <img src="img/logo.png" alt="Logo Los 3 Amigos">
+      <span>Los 3 Amigos</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-menu" aria-label="Navegação principal">
+      <a class="nav-link active" href="#inicio" data-page="inicio">Início</a>
+      <a class="nav-link" href="#biografia" data-page="biografia">Biografia</a>
+      <a class="nav-link" href="#quem-e-quem" data-page="quem-e-quem">Quem é Quem</a>
+      <a class="nav-link" href="#midia" data-page="midia">Mídia</a>
+      <a class="nav-link" href="#contato" data-page="contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active" id="inicio" data-section="inicio" aria-labelledby="inicio-titulo">
+      <div class="hero-image" role="img" aria-label="Los 3 Amigos se apresentando ao vivo">
+        <img src="img/home-photo.png" alt="Banda Los 3 Amigos no palco">
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Rock independente • Brasil</p>
+        <h1 id="inicio-titulo">Los 3 <span>Amigos</span></h1>
+        <p>Três amigos, muitas guitarras e uma energia que não cabe só no palco.</p>
+        <a class="primary-button" href="#midia" data-page="midia">Ouça e veja mais <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="page content-page" id="biografia" data-section="biografia" aria-labelledby="biografia-titulo">
+      <div class="section-heading">
+        <p class="eyebrow">Nossa história</p>
+        <h1 id="biografia-titulo">Biografia</h1>
+      </div>
+      <div class="biography-grid">
+        <div class="feature-block">
+          <span class="block-number">A Questão</span>
+          <h2>DA AMIZADE À MÚSICA</h2>
+          <p>Tudo começou em janeiro de 2026 quando, em conversas por WhatsApp, o Flávio comentou que sempre teve vontade de fazer parte de uma banda punk. Com isso em mente o Luis conversou com o Johnny, com quem já havia feito algumas parcerias musicais. Com o sim de todos, em 26 de janeiro de 2026 a banda foi oficialmente criada através da criação de um grupo de WhatsApp.</p>
+        </div>
+        <div class="feature-block yellow-block">
+          <span class="block-number">A Solução</span>
+          <h2>UMA BANDA MULTIREGIONAL</h2>
+          <p>O maior obstáculo da banda é que cada membro reside em um lugar diferente do Brasil. Johnny mora em Lauro de Freitas na Bahia que fica na região nordeste, já o Flávio reside no município de Magé no estado do Rio de Janeiro que fica na região sudeste e o Luis se isola na cidade de Matinhos, litoral do Paraná, na região Sul. Devido a estas distâncias os ensaios, composições e gravações são todos feitos por WhatsApp. Mesmo assim, lançaram seu primeiro single em novembro de 2026.</p>
+        </div>
+      </div>
+      <button class="back-button" type="button" data-page="inicio">← Voltar ao início</button>
+    </section>
+
+    <section class="page content-page" id="quem-e-quem" data-section="quem-e-quem" aria-labelledby="quem-titulo">
+      <div class="section-heading">
+        <p class="eyebrow">Integrantes</p>
+        <h1 id="quem-titulo">Quem é Quem</h1>
+      </div>
+      <div class="members-grid">
+        <article class="member-card">
+          <img class="member-photo" src="img/qeq1.jpg" alt="Johnny">
+          <h2>Johnny</h2>
+          <p class="role">Guitarra e Vocal</p>
+          <p>Big Johnny (João Roberto) nasceu na primeira capital do Brasil, no ano em que Larry Norman lançou o álbum Only Visiting This Planet. Leciona Língua Inglesa em escola pública da região metropolitana de Salvador e também é letrista e guitarrista das bandas Right Vision (fundada em 2000) e Los Tres Amigos (fundada em 2026). Esteve à frente de uma base do Ministério Aprisco Church em Lauro de Freitas como missionário entre os anos de 2015 a 2021. Hoje mantem o projeto de ação social e evangelismo chamado Missão 33 (desde 2018) e congrega na Igreja Batista da Família (Lauro de Freitas).</p>
+        </article>
+        <article class="member-card">
+          <img class="member-photo" src="img/qeq2.jpg" alt="Flávio">
+          <h2>Flávio</h2>
+          <p class="role">Baixo e Vocal</p>
+          <p>Flávio F. Lopes nasceu em Magé (RJ) e cresceu nos anos 1980 influenciado pelos desenhos da Hanna-Barbera e suas bandas fictícias, que despertaram seu interesse pela música e cultura pop. Na adolescência, descobriu o thrash metal e mergulhou na cena rock, colecionando fitas e revistas. Formado em História, lecionou para adolescentes de diferentes contextos, desenvolvendo diálogo com diversas culturas e tribos urbanas. Hoje, realiza o Arena Christian Rock, projeto missionário ligado à cultura alternativa. Casado e pai de gêmeos, vive o Evangelho de Cristo sem preconceitos.</p>
+        </article>
+        <article class="member-card">
+          <img class="member-photo" src="img/qeq3.jpg" alt="Luis">
+          <h2>Luis</h2>
+          <p class="role">Ritmos e Vocal</p>
+          <p>Luis Vulcanis nasceu em Curitiba, PR mas aos 10 anos de idade foi para o Rio de janeiro onde ganhou gosto pela música principalmente o rock. Em 1984 retornou para Curitiba onde conheceu o movimento punk e fundou as bandas Maus Elementos e Paz Armada. Depois de um iato entre 1988 e 1997 voltou a tocar, primeiro em grupos de Louvor e em 2002 fundou a banda CHC primeira banda JCHC de Ponta Grossa, PR. Em 2010 fundou a banda Safra Vintage e em 2013 a banda Holy Factor que permanece ativa. Luis também é o fundador do Selo Esconderijo Underground Records.</p>
+        </article>
+      </div>
+      <button class="back-button" type="button" data-page="inicio">← Voltar ao início</button>
+    </section>
+
+    <section class="page content-page" id="midia" data-section="midia" aria-labelledby="midia-titulo">
+      <div class="section-heading">
+        <p class="eyebrow">Ouça, veja e acompanhe</p>
+        <h1 id="midia-titulo">Mídia</h1>
+      </div>
+      <div class="media-layout">
+        <article class="media-feature">
+          <div class="video-card">
+            <iframe src="https://www.youtube.com/embed/At2fBAnr5tA?rel=0" title="Los Três Amigos - vídeo" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </article>
+        <div class="media-list">
+          <article class="audio-card">
+            <span class="media-index">01</span>
+            <div><h2>Single em destaque</h2><p>Ouça o novo lançamento</p></div>
+            <audio controls preload="metadata" src="mp3/luzEescuridao.mp3" aria-label="Luz e Escuridão"></audio>
+          </article>
+          <article class="gallery-heading">
+            <span class="media-index">02</span>
+            <div><h2>Fotos e shows</h2><p>Passe o cursor sobre as miniaturas</p></div>
+          </article>
+        </div>
+      </div>
+      <div class="photo-gallery" id="photo-gallery" aria-label="Galeria de fotos da banda"></div>
+      <button class="back-button" type="button" data-page="inicio">← Voltar ao início</button>
+    </section>
+
+    <section class="page content-page" id="contato" data-section="contato" aria-labelledby="contato-titulo">
+      <div class="section-heading">
+        <p class="eyebrow">Shows e informações</p>
+        <h1 id="contato-titulo">Contato</h1>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <h2>Vamos conversar?</h2>
+          <p>Para shows, entrevistas, parcerias ou qualquer assunto da banda, entre em contato.</p>
+          <a href="mailto:esconderijounderground@gmail.com">esconderijounderground@gmail.com</a>
+          <a class="instagram-link" href="https://www.instagram.com/lostresamigospunk/" target="_blank" rel="noopener noreferrer">Instagram @lostresamigospunk</a>
+        </div>
+        <form class="contact-form" id="contact-form" action="https://formsubmit.co/esconderijounderground@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Contato pelo site Los 3 Amigos">
+          <input type="hidden" name="_captcha" value="false">
+          <label>
+            Nome
+            <input type="text" name="nome" required placeholder="Seu nome">
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" required placeholder="voce@email.com">
+          </label>
+          <label>
+            Mensagem
+            <textarea name="mensagem" required rows="5" placeholder="Como podemos ajudar?"></textarea>
+          </label>
+          <button class="primary-button" type="submit">Enviar mensagem <span aria-hidden="true">→</span></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <input type="hidden" name="_next" value="http://127.0.0.1:5500/#resposta">
+        </form>
+      </div>
+      <button class="back-button" type="button" data-page="inicio">← Voltar ao início</button>
+    </section>
+
+    <section class="page response-page" id="resposta" data-section="resposta" aria-labelledby="resposta-titulo">
+      <div class="response-content">
+        <h1 id="resposta-titulo">Obrigado por entrar em contato.</h1>
+        <p>Em breve responderemos a sua mensagem.</p>
+        <button class="back-button" type="button" data-page="inicio">← Voltar ao início</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
